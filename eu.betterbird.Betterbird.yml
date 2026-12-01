@@ -65,8 +65,8 @@ modules:
       - /bin/sccache
     sources:
       - type: archive
-        url: https://github.com/mozilla/sccache/releases/download/v0.20.0/sccache-v0.20.0-x86_64-unknown-linux-musl.tar.gz
-        sha256: c3c5db9cd7e3be12b7bab350d8fe8ae7dcfb7269d5432b269e0dffa1a87c6ed2
+        url: https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-x86_64-unknown-linux-musl.tar.gz
+        sha256: c9f6c5a3ae84d9da0956b28c357a365827bda33f3383647fc0b67484c74a5ea9
         only-arches:
           - x86_64
         x-checker-data:
@@ -77,8 +77,8 @@ modules:
             | .browser_download_url
           url-template: https://github.com/mozilla/sccache/releases/download/$version/sccache-$version-x86_64-unknown-linux-musl.tar.gz
       - type: archive
-        url: https://github.com/mozilla/sccache/releases/download/v0.20.0/sccache-v0.20.0-aarch64-unknown-linux-musl.tar.gz
-        sha256: 1bd78037804baeb9655f6baf8791f99c43388fae6d6b16944d3d93542fa5711a
+        url: https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-aarch64-unknown-linux-musl.tar.gz
+        sha256: 505324daad5fcbb1a3cab5d57d26ef42baf4d10b236df7de93a008196f1f2230
         only-arches:
           - aarch64
         x-checker-data:
@@ -265,11 +265,11 @@ modules:
     sources:
       - type: git
         url: https://github.com/GNOME/evolution-data-server.git
-        tag: 3.62.1
+        tag: 3.62.2
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
-        commit: 757672184698ec9f46cc16cf8860ec312d1e9d36
+        commit: 427e0fdbd4f78c791cedb9cf83ab6fe5ec6a973c
   - name: cbindgen
     buildsystem: simple
     build-commands:
