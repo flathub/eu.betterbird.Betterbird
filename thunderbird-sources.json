@@ -1,112 +1,119 @@
 [
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/cs.xpi",
-        "sha256": "96ff4afcc9fcd94804195397aa817e98c5c1503d308703ca9f4837e132be3cc1",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/cs.xpi",
+        "sha256": "ff4018e1a842971c221bfb58af5a2a6e0f5d8fdb50bcf42fcaa1e46984581634",
         "dest": "langpacks/",
         "dest-filename": "langpack-cs@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/de.xpi",
-        "sha256": "680395eabf819605aba8fcdc33cced255c99e1f48ee3582fde63f42cd020f47c",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/de.xpi",
+        "sha256": "879d0713dd144166271469ef8f647918ceb0f66d6ccba0c42e841306ead61794",
         "dest": "langpacks/",
         "dest-filename": "langpack-de@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/en-GB.xpi",
-        "sha256": "f160c5d49a854fe91f313f7473dd2b8875015a0aaf2273d0bc2c8c300ee139c1",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/en-GB.xpi",
+        "sha256": "ad58214ff35d8a7d4988b34754ec99d51f3c1f2fdd5056f8b1e58aea9ea8bc76",
         "dest": "langpacks/",
         "dest-filename": "langpack-en-GB@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/es-ES.xpi",
-        "sha256": "3138b80fa561699d77642e6d21d23dd03b81962a25e9f2cd94bc88a1b022633e",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/es-ES.xpi",
+        "sha256": "1088b6a9e1bd0b60d6427ce41b6f304d10ffccef6356a6b50b73dec930fee2c1",
         "dest": "langpacks/",
         "dest-filename": "langpack-es-ES@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/fr.xpi",
-        "sha256": "eeae59e80cfd9408ad4c00ad07b91d9c9a1f03406d4a53858e6eaf6e44eacac8",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/fr.xpi",
+        "sha256": "da2e08f4f6dace036500534ccb66da4b9b1b0a094c4bb4886eae0e35f59f2792",
         "dest": "langpacks/",
         "dest-filename": "langpack-fr@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/it.xpi",
-        "sha256": "df3c4b0053db66e5a973bf98d1b41cfff7ef6b0ef8afe571af9f7897821ac2bd",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/it.xpi",
+        "sha256": "7f52477e8411bc25976cad94351aab4ec2e58a35f1447eed38dc1a99f2c00693",
         "dest": "langpacks/",
         "dest-filename": "langpack-it@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/ja.xpi",
-        "sha256": "e5bd7dea98df2411aa281866323e2545dcabb5989b42538a8f7c197d14b63710",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/ja.xpi",
+        "sha256": "53e0850da8eca11c83f419fdb494bc74c2fbbb11824be0a79a13dbe0cdeaa145",
         "dest": "langpacks/",
         "dest-filename": "langpack-ja@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/nl.xpi",
-        "sha256": "0fce975e4035a70b72e18c59aa27a3ac9c222cabc010627d26748164f19a4025",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/nl.xpi",
+        "sha256": "8ec7a5cd061d90cabad10c9a5a966b6d0c316d99406b76a8513b43a56a24de91",
         "dest": "langpacks/",
         "dest-filename": "langpack-nl@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/pl.xpi",
-        "sha256": "107d2707d1de354dde71c852c0993d5d23b276036f19025b6f87442575cb3623",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/pl.xpi",
+        "sha256": "8b411a9a1869aba546214394855cec49e49045a71a4223b0a79d1f576f817d8f",
         "dest": "langpacks/",
         "dest-filename": "langpack-pl@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/pt-BR.xpi",
-        "sha256": "216386ab2d2d4478e7ed5d2d0e849704d8735b07a57d89346776e2002c611b46",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/pt-BR.xpi",
+        "sha256": "b1ed3bb0557da8e7f1a4c1f65f99bb2fe9925ffa74e68cfb96b56fdb89f64487",
         "dest": "langpacks/",
         "dest-filename": "langpack-pt-BR@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/pt-PT.xpi",
-        "sha256": "1349b1d4454be35908e3545127cf2c7faef529b42f64f96864db7ac840f79c85",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/pt-PT.xpi",
+        "sha256": "a28421c4ac9c78581dfdbb2c4b993dec2c9b2d4a8854daa110719af010f549cf",
         "dest": "langpacks/",
         "dest-filename": "langpack-pt-PT@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/ru.xpi",
-        "sha256": "7346e73349965d3537a740d83996b7849ebb5e2c5ef3ba36460a176a2fc40940",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/ru.xpi",
+        "sha256": "acc06b50699620eb40697883a3199486251dc89c6e6a494f8daa7d7954c607b1",
         "dest": "langpacks/",
         "dest-filename": "langpack-ru@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/sv-SE.xpi",
-        "sha256": "e9510f417bb45842a9a9b5fbcdf0af512ff6d326cd9389c1f0cae03e206a18f6",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/sv-SE.xpi",
+        "sha256": "5bfdfc8d91f8245161dd59d8c9f1d8de700ebd3c06b2984784936f400dff7002",
         "dest": "langpacks/",
         "dest-filename": "langpack-sv-SE@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/uk.xpi",
-        "sha256": "3df7c352b485918f1816e0765dc6051cdcfaa271af27246d1cc9415ae3a235f0",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/tr.xpi",
+        "sha256": "d26953723cffcab847d0c193ba0f0f5688d449060bf7f08d5782df1ab55b70e5",
+        "dest": "langpacks/",
+        "dest-filename": "langpack-tr@thunderbird.mozilla.org.xpi"
+    },
+    {
+        "type": "file",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/uk.xpi",
+        "sha256": "acd0a0604c1c01a62d6b592745f71ed205b2d11a02c0c0a2b7fec13735d5c793",
         "dest": "langpacks/",
         "dest-filename": "langpack-uk@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "file",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/linux-x86_64/xpi/zh-CN.xpi",
-        "sha256": "b5f3b3770b0ef40b2ae096db86edbe6eded0d2d54577010358932a7d56a80d91",
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/linux-x86_64/xpi/zh-CN.xpi",
+        "sha256": "135cc5762c532f3012f742a3537f0ef3c2fccc55c3c6f40d1aae235cfdf45176",
         "dest": "langpacks/",
         "dest-filename": "langpack-zh-CN@thunderbird.mozilla.org.xpi"
     },
     {
         "type": "archive",
-        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.8.0esr-candidates/build1/source/thunderbird-153.8.0esr.source.tar.xz",
-        "sha256": "a84eabed72f4813211932377e35376c2dd999df5e09070a05b8a55f42d0d48ac"
+        "url": "https://archive.mozilla.org/pub/thunderbird/candidates/153.9.0esr-candidates/build1/source/thunderbird-153.9.0esr.source.tar.xz",
+        "sha256": "ded56de6451d77f87b186b008c3c00e2b0a23f6f6c07b766cf04b08596e52127"
     }
 ]

@@ -346,9 +346,9 @@ modules:
           - exec /app/lib/betterbird/betterbird "$@"
       - type: git
         url: https://github.com/Betterbird/thunderbird-patches.git
-        commit: 97c8aac4beced1693a2c0fa446debfc038b57705
+        commit: c8472bc891b57e452eafe499ab215cf9016a4fdb
         dest: thunderbird-patches
-        tag: 153.8.0esr-bb14-p2
+        tag: 153.9.0esr-bb15
       - type: file
         path: mozconfig-flatpak
       - type: file
