@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/flatpak/flatpak-builder/main/data/flatpak-manifest.schema.json
 id: eu.betterbird.Betterbird
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 sdk-extensions:
-  - org.freedesktop.Sdk.Extension.node24
+  - org.freedesktop.Sdk.Extension.node26
   - org.freedesktop.Sdk.Extension.llvm22
 command: betterbird
 finish-args:
@@ -65,8 +65,8 @@ modules:
       - /bin/sccache
     sources:
       - type: archive
-        url: https://github.com/mozilla/sccache/releases/download/v0.19.0/sccache-v0.19.0-x86_64-unknown-linux-musl.tar.gz
-        sha256: aa73c7270c997894038c0d8f0d297865f57569e1687883322bc431713d4bb9dd
+        url: https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-x86_64-unknown-linux-musl.tar.gz
+        sha256: 178e37c0b0d48f8f95f72b6ea9e1f2c1327be93822dc98de36d25c851dc65c80
         only-arches:
           - x86_64
         x-checker-data:
@@ -77,8 +77,8 @@ modules:
             | .browser_download_url
           url-template: https://github.com/mozilla/sccache/releases/download/$version/sccache-$version-x86_64-unknown-linux-musl.tar.gz
       - type: archive
-        url: https://github.com/mozilla/sccache/releases/download/v0.19.0/sccache-v0.19.0-aarch64-unknown-linux-musl.tar.gz
-        sha256: 3e47fc4a71b1ddd1b4294a0de9d34498922fdf41e3cd0bda5df3954e3d6deb9d
+        url: https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-aarch64-unknown-linux-musl.tar.gz
+        sha256: 3665b29aa28a6bf40eb13cbc559a0597822d3cf6c868015de1dacd8372266918
         only-arches:
           - aarch64
         x-checker-data:
@@ -167,11 +167,11 @@ modules:
     sources:
       - type: git
         url: https://github.com/LudovicRousseau/PCSC.git
-        tag: 2.5.3
+        tag: 2.5.5
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
-        commit: 58de510789550941e6548399e024083f54b8d4f5
+        commit: ef322f6dd1483e4596fc8fc994a06ade55e7fb8b
   - name: yasm
     build-options:
       cflags: -std=c17
@@ -213,6 +213,10 @@ modules:
           url: https://kerberos.org/dist/krb5/
           version-pattern: href="([\d\.]+)/"
           url-template: https://kerberos.org/dist/krb5/$version/krb5-$version.tar.gz
+      - type: patch
+        # Fix strchr() conformance to C23, required for glibc >= 2.43 (freedesktop SDK 26.08).
+        # Upstream: https://github.com/krb5/krb5/commit/ad4dcf1856dadc4b352b5c8ff08e51c7290fb41f (ticket 9191)
+        path: flatpak-patches/krb5-1.22-c23-strchr.patch
       - type: file
         path: krb5.conf
     cleanup:
@@ -232,8 +236,8 @@ modules:
       - -DLIBICAL_JAVA_BINDINGS=False
     sources:
       - type: archive
-        url: https://github.com/libical/libical/releases/download/v4.0.8/libical-4.0.8.tar.gz
-        sha256: cd486bb3ece8256c34f1a236e174992c66ecb46b592a65f3f55d24d49eb66a5d
+        url: https://github.com/libical/libical/releases/download/v4.0.9/libical-4.0.9.tar.gz
+        sha256: 7f3769bc420694630b81bd0a49a7031efabaca78d6b797afd276ab8f045b1e58
         x-checker-data:
           type: json
           url: https://api.github.com/repos/libical/libical/releases/latest
@@ -265,11 +269,11 @@ modules:
     sources:
       - type: git
         url: https://github.com/GNOME/evolution-data-server.git
-        tag: 3.62.1
+        tag: 3.62.2
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
-        commit: 757672184698ec9f46cc16cf8860ec312d1e9d36
+        commit: 427e0fdbd4f78c791cedb9cf83ab6fe5ec6a973c
   - name: cbindgen
     buildsystem: simple
     build-commands:
@@ -294,12 +298,12 @@ modules:
   - name: betterbird
     buildsystem: simple
     build-options:
-      append-path: /app/lib/rust/bin:/usr/lib/sdk/node24/bin:/usr/lib/sdk/llvm22/bin
+      append-path: /app/lib/rust/bin:/usr/lib/sdk/node26/bin:/usr/lib/sdk/llvm22/bin
       prepend-ld-library-path: /usr/lib/sdk/llvm22/lib
       env:
         TERM: linux
         CARGO_HOME: /run/build/betterbird/cargo
-        npm_config_nodedir: /usr/lib/sdk/node24
+        npm_config_nodedir: /usr/lib/sdk/node26
     build-commands:
       - ./make-mozconfig.sh 153
       - chmod u+x apply-patches.sh
@@ -342,9 +346,9 @@ modules:
           - exec /app/lib/betterbird/betterbird "$@"
       - type: git
         url: https://github.com/Betterbird/thunderbird-patches.git
-        commit: 97c8aac4beced1693a2c0fa446debfc038b57705
+        commit: c8472bc891b57e452eafe499ab215cf9016a4fdb
         dest: thunderbird-patches
-        tag: 153.8.0esr-bb14-p2
+        tag: 153.9.0esr-bb15
       - type: file
         path: mozconfig-flatpak
       - type: file
